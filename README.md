@@ -11,6 +11,7 @@
 ### Academic Project
 - **Study Video Recommendation System** — Academic project focused on recommending relevant YouTube educational videos to students based on their study-related problems.
 
-### Certifications
-- **NPTEL:** Basic Java
-- **Cisco Networking Academy (IIST, 11 Oct 2026):** Python Essentials 2 · Introduction to Modern AI · Introduction to Data Science · Introduction to Cybersecurity
+### Certifications (7 Verified)
+- **NPTEL (IIT Kharagpur, Apr 2026):** Programming in Java (Elite Silver - 86%)
+- **Cognitive Class / IBM Skills Network (Nov 2026):** [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/a1d80da8b5fd4953b186ebcaafc6afb6)
+- **Cisco Networking Academy (via IIST):** Python Essentials 2 · Introduction to Modern AI · Introduction to Data Science · Introduction to Cybersecurity (Oct 2026) · Networking Basics (Feb 2026)
