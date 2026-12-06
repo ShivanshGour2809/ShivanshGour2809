@@ -2,7 +2,7 @@
 
 3rd-year B.Tech Computer Science Engineering student at **Indore Institute of Science and Technology, Indore** (Expected 2028 | CGPA: 7.92) and **Founder of Community Hero**.
 
-- **Portfolio:** [shivanshgour2809.github.io/My_Portfolio](https://shivanshgour2809.github.io/My_Portfolio/)
+- **Portfolio:** [shivansh.communityhero.site](https://shivansh.communityhero.site/)
 - **LinkedIn:** [linkedin.com/in/shivansh-gour-18a016328](https://www.linkedin.com/in/shivansh-gour-18a016328/)
 - **Email:** [shivanshgour1999@gmail.com](mailto:shivanshgour1999@gmail.com)
 
